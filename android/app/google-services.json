@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "245038159612",
+    "project_id": "kids-learning-game-a3513",
+    "storage_bucket": "kids-learning-game-a3513.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:245038159612:android:566f5cd90f556ad8d4a979",
+        "android_client_info": {
+          "package_name": "com.bhinfotech.kidslearning"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATxUXOVQhtBsOmwyijlrWzf7UqrcTxiFs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

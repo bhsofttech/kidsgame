@@ -1,0 +1,41 @@
+name: kids_game
+description: A Flutter Clock Game.
+
+version: 1.0.0+3
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  bloc: ^9.0.0
+  cupertino_icons: ^1.0.8
+  equatable: ^2.0.7
+  flutter_bloc: ^9.1.0
+  intl: ^0.20.2
+  lottie: ^3.3.1
+  shared_preferences: ^2.5.2
+  audioplayers: ^6.7.1
+  flutter_tts: ^4.2.5
+  confetti: ^0.8.0
+  google_fonts: ^8.1.0
+  firebase_core: ^4.2.0
+  firebase_analytics: ^12.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true
+  assets:
+    - assets/audio/
+    - assets/images/
+    - assets/animations/
+    - assets/google_fonts/
+    - assets/fruits/
